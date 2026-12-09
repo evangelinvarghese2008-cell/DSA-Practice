@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 3 | 8 | 4 | 15 |
+| 3 | 8 | 5 | 16 |
 <!-- stats:end -->
 
 ## Problems
@@ -21,6 +21,7 @@ My solutions to LeetCode problems.
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | String, Dynamic Programming, Greedy | [Python3](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.py) |
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | Array, Depth-First Search, Graph Theory, Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph | [Python3](Hard/2097-valid-arrangement-of-pairs/solution.py) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | Array, Prefix Sum | [Python3](Medium/2256-minimum-average-difference/solution.py) |
+| 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | Array, Hash Table, String, String Matching | [Python3](Hard/2301-match-substring-after-replacement/solution.py) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | Math, Simulation | [Python3](Easy/3360-stone-removal-game/solution.py) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | Array, Math, Sliding Window, Enumeration, Number Theory | [Python3](Easy/3411-maximum-subarray-with-equal-products/solution.py) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | String, Stack, Simulation | [Python3](Medium/3561-resulting-string-after-adjacent-removals/solution.py) |
