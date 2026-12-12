@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 3 | 9 | 5 | 17 |
+| 3 | 10 | 5 | 18 |
 <!-- stats:end -->
 
 ## Problems
@@ -26,6 +26,7 @@ My solutions to LeetCode problems.
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | Math, Simulation | [Python3](Easy/3360-stone-removal-game/solution.py) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | Array, Math, Sliding Window, Enumeration, Number Theory | [Python3](Easy/3411-maximum-subarray-with-equal-products/solution.py) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | String, Stack, Simulation | [Python3](Medium/3561-resulting-string-after-adjacent-removals/solution.py) |
+| 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | Array, Math, Greedy, Sorting | [Python3](Medium/3732-maximum-product-of-three-elements-after-one-replacement/solution.py) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Two Pointers, String | [Python3](Easy/3884-first-matching-character-from-both-ends/solution.py) |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Hard | Array, Hash Table, Binary Search, Rolling Hash, Suffix Array, Hash Function | [Python3](Hard/3934-smallest-unique-subarray/solution.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | Array, Dynamic Programming, Greedy | [Python3](Medium/3946-maximum-number-of-items-from-sale-i/solution.py) |
