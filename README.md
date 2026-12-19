@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 3 | 11 | 6 | 20 |
+| 4 | 11 | 6 | 21 |
 <!-- stats:end -->
 
 ## Problems
@@ -17,6 +17,7 @@ My solutions to LeetCode problems.
 | 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting | [Python3](Medium/1202-smallest-string-with-swaps/solution.py) |
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph | [Python3](Hard/1203-sort-items-by-groups-respecting-dependencies/solution.py) |
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | Array, Hash Table, Design | [Python3](Medium/1357-apply-discount-every-n-orders/solution.py) |
+| 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | Array, Two Pointers, String | [Python3](Easy/1961-check-if-string-is-a-prefix-of-array/solution.py) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | Union-Find, Graph Theory | [Python3](Hard/2076-process-restricted-friend-requests/solution.py) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | String, Dynamic Programming, Greedy | [Python3](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.py) |
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | Array, Depth-First Search, Graph Theory, Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph | [Python3](Hard/2097-valid-arrangement-of-pairs/solution.py) |
