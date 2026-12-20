@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 4 | 11 | 6 | 21 |
+| 4 | 12 | 6 | 22 |
 <!-- stats:end -->
 
 ## Problems
@@ -21,6 +21,7 @@ My solutions to LeetCode problems.
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | Union-Find, Graph Theory | [Python3](Hard/2076-process-restricted-friend-requests/solution.py) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | String, Dynamic Programming, Greedy | [Python3](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.py) |
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | Array, Depth-First Search, Graph Theory, Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph | [Python3](Hard/2097-valid-arrangement-of-pairs/solution.py) |
+| 2104 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | Array, Stack, Monotonic Stack | [Python3](Medium/2104-sum-of-subarray-ranges/solution.py) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | Array, Prefix Sum | [Python3](Medium/2256-minimum-average-difference/solution.py) |
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | Array, Hash Table, Simulation | [Python3](Medium/2295-replace-elements-in-an-array/solution.py) |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | Array, Hash Table, String, String Matching | [Python3](Hard/2301-match-substring-after-replacement/solution.py) |
